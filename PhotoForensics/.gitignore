@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Uploaded Images
+static/uploads/*
+
+# Generated Reports
+static/reports/*
+static/ela/ela_*
+static/ela/highlight_*
+static/histograms/histogram_*
+static/noise/noise_*
+
+# OS Files
+Thumbs.db
+.DS_Store
