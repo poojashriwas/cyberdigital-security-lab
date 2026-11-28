@@ -31,3 +31,19 @@ PhotoForensics/static/noise/*
 *.log
 Thumbs.db
 .DS_Store
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
