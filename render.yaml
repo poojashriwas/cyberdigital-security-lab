@@ -2,6 +2,7 @@ services:
   - type: web
     name: digital-security-lab
     runtime: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:application
     envVars:
